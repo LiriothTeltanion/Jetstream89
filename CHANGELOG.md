@@ -2,6 +2,12 @@
 
 All notable Jetstream89 changes are recorded here. The project follows a simple semantic-versioning direction while it remains a prototype.
 
+## Unreleased
+
+- Add preview-server contract tests (`tests/server.test.js`): public pages and assets are served with the right content type, while source, lockfiles, workflow files and repository metadata answer with the site's 404 page, including `../` traversal attempts. They skip with a clear reason when `npm ci` has not run.
+- Add station-clock round-trip tests (`tests/station-time.test.js`), including the repeated autumn hour on 25 October 2026.
+- Ignore `node_modules/` so a local `npm ci` leaves the working tree clean.
+
 ## Share previews - 2026-11-12
 
 - Show a 1200 × 630 preview card when a page link is shared in WhatsApp, Telegram, X or LinkedIn (Open Graph and Twitter card tags on all seven public pages).
