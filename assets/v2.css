@@ -688,3 +688,9 @@ body[data-density="compact"] .studio-card {
     animation: none !important;
   }
 }
+
+/* Station destinations and creator destinations serve different navigation tasks. */
+.station-creator-credit { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; padding: 1rem 0; margin-block-start: 1.2rem; border-block-start: 1px solid #49616f; color: #f0f4f5; background: #111c24; font-size: .87rem; }
+.station-creator-credit a, .station-creator-credit button { color: #bde6fa; text-decoration: underline; text-underline-offset: .2em; padding: .45rem .18rem; }
+.station-creator-credit button { background: none; border: 0; font: inherit; cursor: pointer; }
+.station-creator-credit :is(a, button):focus-visible { outline: 2px solid #ffdc9c; outline-offset: 2px; }
