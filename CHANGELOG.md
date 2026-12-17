@@ -8,6 +8,10 @@ All notable Jetstream89 changes are recorded here. The project follows a simple 
 - Add station-clock round-trip tests (`tests/station-time.test.js`), including the repeated autumn hour on 25 October 2026.
 - Ignore `node_modules/` so a local `npm ci` leaves the working tree clean.
 
+## Portfolio link - 2026-12-11
+
+- Add Kevin Cusnir's stable online portfolio to his Flight Crew profile, alongside the existing GitHub and repository links.
+
 ## Share previews - 2026-11-12
 
 - Show a 1200 × 630 preview card when a page link is shared in WhatsApp, Telegram, X or LinkedIn (Open Graph and Twitter card tags on all seven public pages).

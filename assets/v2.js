@@ -20,6 +20,7 @@ const JETSTREAM89_V2 = Object.freeze({
 
 const copy = {
   en: {
+    "crew.kevin.portfolio": "Portfolio",
     "desk.show.0": "Familiar 70s–90s songs, short recorded links, lighter energy and a clean morning takeoff.",
     "desk.show.1": "History, geography, production, scenes, instruments and educational music stories.",
     "desk.show.2": "Jack Rodríguez hosts requests, stories, energetic classics and community interaction.",
@@ -204,6 +205,7 @@ const copy = {
     "studio.pageIntro": "A transparent control deck for personal preferences, integration readiness and the evolution of the project."
   },
   es: {
+    "crew.kevin.portfolio": "Portfolio",
     "desk.show.0": "Rock de los 70 a los 90, intervenciones breves y un arranque tranquilo.",
     "desk.show.1": "Historia, geografía, producción, escenas, instrumentos y relatos de la música.",
     "desk.show.2": "Jack Rodríguez presenta clásicos con energía, historias y peticiones de la comunidad.",
