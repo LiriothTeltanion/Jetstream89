@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/hero-flightdeck.svg" alt="Jetstream89 neon flightdeck" width="920">
+  <img src="./assets/readme/circuit-cover.webp" width="640" alt="A circuit illustration for the independent radio station"><br>
+  <strong>Jetstream89 · Independent rock radio hosted by Jack Rodríguez and Kevin Cusnir.</strong><br>
+  <sub>Concept artwork generated for this project.</sub>
 </p>
 
 <h1 align="center">📻 Jetstream89</h1>
@@ -229,3 +231,17 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 ## 📄 License
 
 Software in this repository is released under the [MIT License](LICENSE). Music, artist identities, platform brands, trademarks and third-party content remain subject to their respective rights.
+
+<details>
+<summary>Previous project artwork</summary>
+
+<img src="assets/hero-flightdeck.svg" alt="Jetstream89 neon flightdeck" width="920">
+
+</details>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/kc-lt-signature-v3b-on-dark.svg">
+    <img src="./assets/readme/kc-lt-signature-v3b-on-light.svg" width="160" alt="Kevin Cusnir / Lirioth Teltanion signature">
+  </picture>
+</p>
