@@ -60,7 +60,7 @@ The first screen leads to a playlist or a discovery route. The Listening Room lo
 
 The presentation of planned shows by day and station time follows an established radio convention. [KEXP schedule](https://www.kexp.org/schedule/)
 
-Run `npm test` for local preference and schedule conversion checks. The GitHub Pages validation job also checks the JavaScript and static links.
+Run `npm test` for local preference and schedule conversion checks. After `npm ci`, the same command also starts the local preview server and checks that it serves only public pages and assets (never `server.js`, lockfiles or repository metadata, even through `../` paths). The GitHub Pages validation job also checks the JavaScript and static links.
 
 Version 2 expands the original cockpit into a more complete station universe:
 
