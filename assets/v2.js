@@ -20,6 +20,7 @@ const JETSTREAM89_V2 = Object.freeze({
 
 const copy = {
   en: {
+    "crew.kevin.portfolio": "Portfolio",
     "desk.show.0": "Familiar 70s–90s songs, short recorded links, lighter energy and a clean morning takeoff.",
     "desk.show.1": "History, geography, production, scenes, instruments and educational music stories.",
     "desk.show.2": "Jack Rodríguez hosts requests, stories, energetic classics and community interaction.",
@@ -204,6 +205,7 @@ const copy = {
     "studio.pageIntro": "A transparent control deck for personal preferences, integration readiness and the evolution of the project."
   },
   es: {
+    "crew.kevin.portfolio": "Portfolio",
     "desk.show.0": "Rock de los 70 a los 90, intervenciones breves y un arranque tranquilo.",
     "desk.show.1": "Historia, geografía, producción, escenas, instrumentos y relatos de la música.",
     "desk.show.2": "Jack Rodríguez presenta clásicos con energía, historias y peticiones de la comunidad.",
@@ -564,3 +566,48 @@ const versionElements = v2SelectAll("[data-current-version]");
 versionElements.forEach((element) => {
   element.textContent = JETSTREAM89_V2.version;
 });
+
+// Keep author credits separate from station credits and product links.
+// Hebrew is a local reading option for this footer; the station remains bilingual.
+function mountCreatorCredits() {
+  const footer = document.querySelector("footer.footer");
+  if (!footer || footer.querySelector(".station-creator-credit")) return;
+  const words = {
+    en: ["Creator links", "Website by Kevin Cusnir", "Portfolio", "English"],
+    es: ["Enlaces del autor", "Sitio web de Kevin Cusnir", "Portafolio", "Español"],
+    he: ["קישורים של היוצר", "אתר מאת קווין קוסניר", "תיק עבודות", "עברית"],
+  };
+  const nav = document.createElement("nav");
+  nav.className = "station-creator-credit";
+  const by = document.createElement("span");
+  const makeLink = (url, text) => {
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = text;
+    return link;
+  };
+  const port = makeLink("https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/", "");
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  nav.append(by, port, makeLink("https://github.com/LiriothTeltanion", "GitHub"),
+    makeLink("https://www.linkedin.com/in/kevin-cusnir-883173b4/", "LinkedIn"), toggle);
+  footer.append(nav);
+  let inHebrew = false;
+  const render = () => {
+    const siteLang = document.documentElement.lang === "es" ? "es" : "en";
+    const lang = inHebrew ? "he" : siteLang;
+    const [label, author, portfolio] = words[lang];
+    nav.lang = lang;
+    nav.dir = inHebrew ? "rtl" : "ltr";
+    nav.setAttribute("aria-label", label);
+    by.textContent = author;
+    port.textContent = portfolio;
+    toggle.lang = inHebrew ? siteLang : "he";
+    toggle.textContent = inHebrew ? words[siteLang][3] : words.he[3];
+    toggle.setAttribute("aria-pressed", String(inHebrew));
+  };
+  toggle.addEventListener("click", () => { inHebrew = !inHebrew; render(); });
+  document.addEventListener("jetstream-locale", () => { inHebrew = false; render(); });
+  render();
+}
+mountCreatorCredits();

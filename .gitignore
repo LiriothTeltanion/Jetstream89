@@ -3,3 +3,6 @@ AGENTS.local.md
 CLAUDE.local.md
 *.local.md
 .claude/settings.local.json
+
+# Dependencies installed by npm ci (express for the local preview server)
+node_modules/
