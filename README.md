@@ -1,7 +1,8 @@
 <p align="center">
-  <img src="./assets/readme/circuit-cover.webp" width="640" alt="A circuit illustration for the independent radio station"><br>
-  <strong>Jetstream89 · Independent rock radio hosted by Jack Rodríguez and Kevin Cusnir.</strong><br>
-  <sub>Concept artwork generated for this project.</sub>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/jetstream89-banner.svg">
+    <img src="./assets/readme/jetstream89-banner-animated.svg" width="100%" alt="Jetstream89 — Turn Up. Take Flight. Independent rock radio hosted by Jack Rodríguez and Kevin Cusnir">
+  </picture>
 </p>
 
 <h1 align="center">📻 Jetstream89</h1>
