@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/jetstream89-banner.svg">
-    <img src="./assets/readme/jetstream89-banner-animated.svg" width="100%" alt="Jetstream89 — Turn Up. Take Flight. Independent rock radio hosted by Jack Rodríguez and Kevin Cusnir">
+    <img src="./assets/readme/jetstream89-banner-animated.svg" width="100%" alt="Jetstream89 banner: an FM dial tuned to 89, an ON AIR lamp, stereo level meters and a jet contrail across a late-night sky">
   </picture>
 </p>
 
