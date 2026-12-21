@@ -22,6 +22,16 @@
 |---|---|
 | <img src="docs/screenshots/listening-desk-desktop.jpg" width="560" alt="Jetstream89 listening desk with a studio microphone, a warm orange headline and three Spotify playlist choices" /> | <img src="docs/screenshots/listening-desk-mobile.jpg" width="220" alt="Spanish Jetstream89 home on a phone with navigation, playlist and discovery links" /> |
 
+### Inside the station · 2.0.0
+
+The [program guide](https://liriothteltanion.github.io/Jetstream89/schedule.html) lets you filter the proposed lineup. [Station Studio](https://liriothteltanion.github.io/Jetstream89/studio.html) shows the language options, local preferences and demo stream status.
+
+| Program guide · desktop | Station Studio · phone |
+| --- | --- |
+| <img src="docs/screenshots/2026-12-21/program-guide-desktop.jpg" width="560" alt="Schedule preview with a weekday picker, station time, local time switch and genre filters"> | <img src="docs/screenshots/2026-12-21/studio-mobile.jpg" width="220" alt="Station Studio on a phone showing version 2.0.0, English and Spanish, local storage and demo mode"> |
+
+Captured on GitHub Pages on 21 December 2026. The schedule contains editorial plans, and the player identifies the stream as disconnected.
+
 <details>
 <summary>Earlier station front page</summary>
 
