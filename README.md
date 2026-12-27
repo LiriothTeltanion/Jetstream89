@@ -16,6 +16,34 @@
   <a href="studio.html">Station Studio</a>
 </p>
 
+<div align="center">
+
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Jetstream89/pages.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml)
+[![Live](https://img.shields.io/badge/live-open%20the%20station-0e7490?logo=googlechrome&logoColor=white)](https://liriothteltanion.github.io/Jetstream89/)
+[![Version](https://img.shields.io/github/package-json/v/LiriothTeltanion/Jetstream89?label=version&logo=npm&color=2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Jetstream89?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Jetstream89)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Jetstream89?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Jetstream89/commits/main)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES-be185d?logo=googletranslate&logoColor=white)
+
+</div>
+
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | A website for an online rock station, with a program guide, music stories and playlists in English and Spanish. |
+| **Try it** | [Open the station](https://liriothteltanion.github.io/Jetstream89/) |
+| **My part** | Design, code, both languages and the tests. I host the station with Jack Rodríguez. |
+| **Built with** | HTML, CSS and JavaScript without a framework, Web Audio, and a small Express server for local previews. |
+| **Checks** | 11 automated tests, plus HTML, link and script checks before each deployment. |
+| **Limits** | This is a prototype. It plays Spotify embeds and has no live broadcast yet. |
+
 ## 📸 Screenshots
 
 | Listening Desk · Desktop | Listening Desk · Phone |
@@ -181,6 +209,14 @@ Jetstream89/
 └── README.md
 ```
 
+## 💻 Run it locally
+
+```bash
+npm ci
+npm start
+npm test
+```
+
 ## 🧪 Quality workflow
 
 `.github/workflows/pages.yml` runs on pull requests, pushes to `main` and manual dispatches.
@@ -210,6 +246,12 @@ Expected project URL:
 ```text
 https://liriothteltanion.github.io/Jetstream89/
 ```
+
+## What I learned
+
+- Station time needs two special cases a year: one hour that does not exist and one that happens twice. The tests cover both.
+- A preview server should publish a short list of files. The tests try to read private files through `../` paths and expect a refusal.
+- Loading the Spotify player only when a visitor asks keeps it out of the first page load.
 
 ## 🛣️ Roadmap
 
