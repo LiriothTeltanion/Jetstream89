@@ -18,9 +18,18 @@
 
 <div align="center">
 
-[![CI](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml)
-[![Live](https://img.shields.io/badge/live-open-0e7490)](https://liriothteltanion.github.io/Jetstream89/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-475569)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Jetstream89/pages.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml)
+[![Live](https://img.shields.io/badge/live-open%20the%20station-0e7490?logo=googlechrome&logoColor=white)](https://liriothteltanion.github.io/Jetstream89/)
+[![Version](https://img.shields.io/github/package-json/v/LiriothTeltanion/Jetstream89?label=version&logo=npm&color=2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Jetstream89?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Jetstream89)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Jetstream89?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Jetstream89/commits/main)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20ES-be185d?logo=googletranslate&logoColor=white)
 
 </div>
 
