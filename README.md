@@ -44,6 +44,17 @@
 | **Checks** | 11 automated tests, plus HTML, link and script checks before each deployment. |
 | **Limits** | This is a prototype. It plays Spotify embeds and has no live broadcast yet. |
 
+## See it in action
+
+<a href="https://liriothteltanion.github.io/Jetstream89/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/station-demo-still.jpg">
+    <img src="docs/media/station-demo.gif" width="100%" alt="Ten-second tour of Jetstream89: choosing a playlist lane, filtering music routes, the local request form and the switch to Spanish">
+  </picture>
+</a>
+
+Recorded on the live site on 27 December 2026.
+
 ## 📸 Screenshots
 
 | Listening Desk · Desktop | Listening Desk · Phone |
