@@ -16,13 +16,13 @@
   <a href="studio.html">Station Studio</a>
 </p>
 
-<p align="center">
+<div align="center">
 
 [![CI](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml)
 [![Live](https://img.shields.io/badge/live-open-0e7490)](https://liriothteltanion.github.io/Jetstream89/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-475569)](LICENSE)
 
-</p>
+</div>
 
 ## At a glance
 
