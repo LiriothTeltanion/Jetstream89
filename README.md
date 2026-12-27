@@ -16,6 +16,25 @@
   <a href="studio.html">Station Studio</a>
 </p>
 
+<p align="center">
+
+[![CI](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/LiriothTeltanion/Jetstream89/actions/workflows/pages.yml)
+[![Live](https://img.shields.io/badge/live-open-0e7490)](https://liriothteltanion.github.io/Jetstream89/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569)](LICENSE)
+
+</p>
+
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | A website for an online rock station, with a program guide, music stories and playlists in English and Spanish. |
+| **Try it** | [Open the station](https://liriothteltanion.github.io/Jetstream89/) |
+| **My part** | Design, code, both languages and the tests. I host the station with Jack Rodríguez. |
+| **Built with** | HTML, CSS and JavaScript without a framework, Web Audio, and a small Express server for local previews. |
+| **Checks** | 11 automated tests, plus HTML, link and script checks before each deployment. |
+| **Limits** | This is a prototype. It plays Spotify embeds and has no live broadcast yet. |
+
 ## 📸 Screenshots
 
 | Listening Desk · Desktop | Listening Desk · Phone |
@@ -181,6 +200,14 @@ Jetstream89/
 └── README.md
 ```
 
+## 💻 Run it locally
+
+```bash
+npm ci
+npm start
+npm test
+```
+
 ## 🧪 Quality workflow
 
 `.github/workflows/pages.yml` runs on pull requests, pushes to `main` and manual dispatches.
@@ -210,6 +237,12 @@ Expected project URL:
 ```text
 https://liriothteltanion.github.io/Jetstream89/
 ```
+
+## What I learned
+
+- Station time needs two special cases a year: one hour that does not exist and one that happens twice. The tests cover both.
+- A preview server should publish a short list of files. The tests try to read private files through `../` paths and expect a refusal.
+- Loading the Spotify player only when a visitor asks keeps it out of the first page load.
 
 ## 🛣️ Roadmap
 
