@@ -32,7 +32,7 @@ const playButtons = $$('[data-action="toggle-stream"]');
  */
 function showToast(message) {
   if (!toast) return;
-  toast.textContent = message;
+  toast.textContent = window.jetstreamPhrase?.(message) ?? message;
   toast.classList.add("is-visible");
   window.clearTimeout(showToast.timerId);
   showToast.timerId = window.setTimeout(() => {
@@ -71,18 +71,18 @@ async function toggleStream() {
   try {
     if (!audio.src) audio.src = CONFIG.streamUrl;
     if (audio.paused) {
-      if (streamStatus) streamStatus.textContent = "Connecting to Jetstream89…";
+      if (streamStatus) streamStatus.textContent = window.jetstreamPhrase?.("Connecting to Jetstream89…") ?? "Connecting to Jetstream89…";
       await audio.play();
-      if (streamStatus) streamStatus.textContent = "Jetstream89 live stream";
+      if (streamStatus) streamStatus.textContent = window.jetstreamPhrase?.("Jetstream89 live stream") ?? "Jetstream89 live stream";
       setPlayState(true);
     } else {
       audio.pause();
-      if (streamStatus) streamStatus.textContent = "Stream paused";
+      if (streamStatus) streamStatus.textContent = window.jetstreamPhrase?.("Stream paused") ?? "Stream paused";
       setPlayState(false);
     }
   } catch (error) {
     console.error("Jetstream89 stream error", error);
-    if (streamStatus) streamStatus.textContent = "Stream unavailable";
+    if (streamStatus) streamStatus.textContent = window.jetstreamPhrase?.("Stream unavailable") ?? "Stream unavailable";
     showToast("The stream could not be opened. Check HTTPS, CORS, and the source URL.");
     setPlayState(false);
   }
@@ -302,16 +302,45 @@ function readTasteProfile() {
   return values;
 }
 
+let shownTaste = null;
+let tasteFrame = 0;
+
 /**
- * Render the radar polygon for the taste profile.
+ * Draw the radar polygon for one set of values.
  * @param {number[]} values Six taste values.
  * @returns {void}
  */
-function updateTasteRadar(values) {
+function drawTasteRadar(values) {
   const polygon = $("#taste-polygon");
   if (!polygon) return;
   const points = values.map((value, index) => polarPoint(index, value).join(",")).join(" ");
   polygon.setAttribute("points", points);
+  shownTaste = values;
+}
+
+/**
+ * Move the radar to new values. The change is instant on first paint and when
+ * the visitor prefers reduced motion.
+ * @param {number[]} values Six taste values.
+ * @returns {void}
+ */
+function updateTasteRadar(values) {
+  window.cancelAnimationFrame(tasteFrame);
+  const calm = document.body.classList.contains("reduce-motion")
+    || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!shownTaste || calm) {
+    drawTasteRadar(values);
+    return;
+  }
+  const from = shownTaste;
+  const started = performance.now();
+  const step = (now) => {
+    const progress = Math.min(1, Math.max(0, (now - started) / 450));
+    const eased = 1 - (1 - progress) ** 3;
+    drawTasteRadar(values.map((value, index) => from[index] + (value - from[index]) * eased));
+    if (progress < 1) tasteFrame = window.requestAnimationFrame(step);
+  };
+  tasteFrame = window.requestAnimationFrame(step);
 }
 
 $$('[data-taste-axis]').forEach((input) => {

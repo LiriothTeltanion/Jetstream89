@@ -41,7 +41,7 @@
 | **Try it** | [Open the station](https://liriothteltanion.github.io/Jetstream89/) |
 | **My part** | Design, code, both languages and the tests. I host the station with Jack Rodríguez. |
 | **Built with** | HTML, CSS and JavaScript without a framework, Web Audio, and a small Express server for local previews. |
-| **Checks** | 11 automated tests, plus HTML, link and script checks before each deployment. |
+| **Checks** | 18 automated tests, plus HTML, link and script checks before each deployment. |
 | **Limits** | This is a prototype. It plays Spotify embeds and has no live broadcast yet. |
 
 ## See it in action
