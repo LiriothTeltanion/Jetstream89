@@ -71,23 +71,17 @@ The [program guide](https://liriothteltanion.github.io/Jetstream89/schedule.html
 
 Captured on GitHub Pages on 21 December 2026. The schedule contains editorial plans, and the player identifies the stream as disconnected.
 
-<details>
-<summary>Earlier station front page</summary>
+**Earlier station front page**
 
 | Desktop | Phone |
 |---|---|
 | <img src="docs/screenshots/station-frontpage-desktop.jpg" width="560" alt="Jetstream89's late-night radio studio cover, with visible Spotify and station-ident links" /> | <img src="docs/screenshots/station-frontpage-mobile.jpg" width="220" alt="The Spanish Jetstream89 home on a 390-pixel phone with quick navigation and two listening links" /> |
 
-</details>
-
-<details>
-<summary>Earlier Flight Crew interface</summary>
+**Earlier Flight Crew interface**
 
 | Desktop | Phone |
 |---|---|
 | <img src="docs/screenshots/jetstream89-desktop.jpg" width="560" alt="Jetstream89 home on desktop in Spanish: sidebar with station routes, the JETSTREAM89 wordmark, the Turn up, take flight tagline and the play button over a neon circuit-board background" /> | <img src="docs/screenshots/jetstream89-mobile.jpg" width="220" alt="Jetstream89 home on a 375 pixel phone screen: the full wordmark, tagline, description and stacked play, Spotify and schedule buttons fit the screen" /> |
-
-</details>
 
 ## ✈️ What Jetstream89 is
 
@@ -296,12 +290,9 @@ Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 Software in this repository is released under the [MIT License](LICENSE). Music, artist identities, platform brands, trademarks and third-party content remain subject to their respective rights.
 
-<details>
-<summary>Previous project artwork</summary>
+**Previous project artwork**
 
 <img src="assets/hero-flightdeck.svg" alt="Jetstream89 neon flightdeck" width="920">
-
-</details>
 
 <p align="center">
   <picture>
