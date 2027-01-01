@@ -265,7 +265,7 @@ https://liriothteltanion.github.io/Jetstream89/
 - [ ] Complete translation coverage for every editorial paragraph and form label
 - [ ] Add automated accessibility checks and browser tests
 - [ ] Add a service worker and offline shell without caching music streams
-- [ ] Add rights-safe screenshots and social preview assets
+- [x] Add rights-safe screenshots and social preview assets (visible gallery above; 1200 × 630 Open Graph image in `assets/social/`)
 
 ### Future full-stack station
 
