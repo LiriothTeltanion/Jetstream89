@@ -102,6 +102,13 @@ The current release is a **static, GitHub Pages-compatible prototype**. It provi
 
 ### Listening Desk
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/listen-still.svg">
+    <img src="assets/readme/chapters/listen.svg" width="100%" alt="A stylized playlist selector and a dial labeled 89, the brand code, not an FM frequency.">
+  </picture>
+</p>
+
 The first screen leads to a playlist or a discovery route. The Listening Room loads a [Spotify Embed](https://developer.spotify.com/documentation/embeds) only when asked. Direct links work without JavaScript. The Guide gives station and visitor times, including Jerusalem daylight-saving changes, and marks shows as editorial plans. The original studio art and four local Merch Lab images are illustrations for this prototype. Favorites and reversible merch interest use browser storage.
 
 The presentation of planned shows by day and station time follows an established radio convention. [KEXP schedule](https://www.kexp.org/schedule/)
@@ -124,6 +131,13 @@ Version 2 expands the original cockpit into a more complete station universe:
 - stronger CI checks for JavaScript, required files, HTML, internal links and brand consistency
 
 ## 🧭 Pages
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/schedule-still.svg">
+    <img src="assets/readme/chapters/schedule.svg" width="100%" alt="Two illustrative clock faces with a connection between station and visitor time, showing the timezone conversion idea.">
+  </picture>
+</p>
 
 | Page | Purpose |
 |---|---|
@@ -166,6 +180,13 @@ const CONFIG = Object.freeze({
 A production station also needs confirmed music licenses, authorized recordings, moderation rules, privacy documentation and operational monitoring.
 
 ## 🔐 Privacy and honesty
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/privacy-still.svg">
+    <img src="assets/readme/chapters/privacy.svg" width="100%" alt="The browser and local-storage cylinder are joined by a short arrow; no remote service appears.">
+  </picture>
+</p>
 
 Browser-only prototypes use `localStorage` for:
 
