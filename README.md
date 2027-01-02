@@ -102,6 +102,15 @@ The current release is a **static, GitHub Pages-compatible prototype**. It provi
 
 ### Listening Desk
 
+<p align="center"><sub>Refined mechanical illustration, V2.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/v2/listen-still.svg">
+    <img src="assets/readme/chapters/v2/listen.svg" width="100%" alt="A stylized playlist selector and a dial labeled 89, the brand code, not an FM frequency. Refined dimensional V2 with a mechanical teaching animation; concept illustration.">
+  </picture>
+</p>
+<p align="center"><sub>Earlier V1 study, preserved.</sub></p>
+
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/listen-still.svg">
@@ -131,6 +140,15 @@ Version 2 expands the original cockpit into a more complete station universe:
 - stronger CI checks for JavaScript, required files, HTML, internal links and brand consistency
 
 ## 🧭 Pages
+
+<p align="center"><sub>Refined mechanical illustration, V2.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/v2/schedule-still.svg">
+    <img src="assets/readme/chapters/v2/schedule.svg" width="100%" alt="Two illustrative clock faces with a connection between station and visitor time, showing the timezone conversion idea. Refined dimensional V2 with a mechanical teaching animation; concept illustration.">
+  </picture>
+</p>
+<p align="center"><sub>Earlier V1 study, preserved.</sub></p>
 
 <p align="center">
   <picture>
@@ -180,6 +198,15 @@ const CONFIG = Object.freeze({
 A production station also needs confirmed music licenses, authorized recordings, moderation rules, privacy documentation and operational monitoring.
 
 ## 🔐 Privacy and honesty
+
+<p align="center"><sub>Refined mechanical illustration, V2.</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/chapters/v2/privacy-still.svg">
+    <img src="assets/readme/chapters/v2/privacy.svg" width="100%" alt="The browser and local-storage cylinder are joined by a short arrow; no remote service appears. Refined dimensional V2 with a mechanical teaching animation; concept illustration.">
+  </picture>
+</p>
+<p align="center"><sub>Earlier V1 study, preserved.</sub></p>
 
 <p align="center">
   <picture>
